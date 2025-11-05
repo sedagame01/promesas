@@ -1,0 +1,17 @@
+
+
+button{
+    width: 120px;
+    height: 60px;
+    background-color: brown;
+    border-radius: 10px;
+    border: solid gray 3px;
+    cursor: pointer;
+}
+#boton:hover {
+  background-color: #0056b3; 
+  color: #ffc107;           
+}
+p{
+    font-size: 2rem;
+}
